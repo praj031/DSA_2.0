@@ -2,7 +2,7 @@ package Pattern_Programing;
 
 public class Java2 {
     public static void main(String[] args) {
-
+        //26. Remove Duplicates from Sorted Array
         int[] arr = {0,0,1,1,1,2,2,3,3,4};
         int i = 0;
         int j = 1;
